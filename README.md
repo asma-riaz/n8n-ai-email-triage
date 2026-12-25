@@ -4,7 +4,11 @@ An n8n workflow that reads incoming emails, classifies them with an LLM, labels 
 
 Built as part of my AI automation portfolio. I tested it only with fake emails.
 
-![Workflow](images/workflow-canva.png)
+<p align="center">
+  <img src="images/workflow-canva.png" alt="AI Email Triage Workflow">
+  <br>
+  <em>AI Email Triage Assistant – n8n Workflow</em>
+</p>
 
 ## What it does
 
